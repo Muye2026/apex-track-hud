@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "agentName": "Apex",
+  "agentDesc": "眼镜端赛道驾驶 HUD：离线模拟回放圈速、赛道走线、车速与双轴 G 力。",
+  "agentPrompt": "",
+  "agentLogo": "",
+  "nativeVersion": "1.0.0",
+  "inkVersion": ">=0.17.0",
+  "permissions": []
+}

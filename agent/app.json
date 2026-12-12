@@ -1,0 +1,16 @@
+{
+  "pages": [
+    "pages/apex/index",
+    "pages/index/index"
+  ],
+  "widgets": [
+    {
+      "path": "widgets/status/index",
+      "family": "1x1",
+      "placement": "persistent",
+      "displayName": "Status",
+      "description": "Shows the current glasses battery level."
+    }
+  ],
+  "permissions": []
+}

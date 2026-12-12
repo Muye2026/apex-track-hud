@@ -1,0 +1,9 @@
+.DS_Store
+/.workbuddy/
+/build/
+/agent/.aix/
+/node_modules/
+.env
+.env.*
+/补充/
+/Apex-产品定义-v0.2.md
